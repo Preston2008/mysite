@@ -54,6 +54,11 @@ table#siteUpdates {
 	margin-top: -5px;
 }
 
+table#siteUpdates a,
+table#siteUpdates a:visited {
+	color: blue;
+}
+
 table#statusBar tr,
 table#siteUpdates tr,
 table#webRing tr {
