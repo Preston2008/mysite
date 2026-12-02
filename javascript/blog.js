@@ -4,7 +4,7 @@ $(document).ready(function() {
 	var listsize = $("#blog ul li").length;
 	$("#blog ul li").slice(pagesize, listsize).hide();
 	
-	$("#pager ul li").click(function() {
+	$("#pager ul li.page").click(function() {
 		
 		var index = $(this).text();
 		
