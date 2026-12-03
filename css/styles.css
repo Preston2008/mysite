@@ -555,7 +555,7 @@ video {
   
   .main-content#odyssey {
 	padding-top: 0px !important;
-}
+  }
 
   .main-content#goodies, .main-content#gallery, .main-content#blog {
 	padding-top: 50px !important;
@@ -649,7 +649,12 @@ video {
   
   #ufo .divider {
   	width: 100%;
-  }  
+  }
+  
+  .main-content#sitemap {
+	min-height: 1000px;
+  }
+}
 
 @media (orientation: landscape) {
   #footer, #footer-blog {
