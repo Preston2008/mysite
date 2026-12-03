@@ -535,7 +535,7 @@ video {
 	position: fixed !important;
   }
 
-  #footer.faq, #footer.goodies, #footer.aboutme, #footer.home, #footer.ufo {
+  #footer.faq, #footer.goodies, #footer.aboutme, #footer.home, #footer.ufo, #footer.sitemap {
 	position: relative !important;
 	padding-top: 100px;
   }
@@ -649,10 +649,6 @@ video {
   
   #ufo .divider {
   	width: 100%;
-  }
-  
-  .main-content#sitemap {
-	min-height: 1000px;
   }
 }
 
