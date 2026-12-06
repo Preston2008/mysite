@@ -233,9 +233,13 @@ img#contact {
 	padding-top: 50px;
 }
 
-#menu a {
+/**#menu a {
 	font-family: ComicSansMS;
 	text-decoration: none;
+}*/
+
+#menu a {
+	color: red;
 }
 
 #menu a:hover {
@@ -244,12 +248,12 @@ img#contact {
 
 #menu a:visited, #blog a:visited, #officecamlink, #funny a:visited, #siteUpdates a:visited, #webRing a:visited {
 	color: red;
-	font-family: ComicSansMS;
+	/**font-family: ComicSansMS;*/
 }
 
-#menu.sitemap a
-#menu.sitemap a:visited {
-	color: white;
+.sitemap#menu a
+.sitemap#menu a:visited {
+	color: white !important;
 }
 
 /*FAQ Page*/
