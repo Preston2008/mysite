@@ -172,6 +172,12 @@ marquee {
 	padding-top: 50px;
 }
 
+.main-content#events {
+	padding-top: 50px;
+	margin-left: 100px;
+	text-align: left;
+}
+
 .main-content#aboutme {
 	margin-right: 200px;
 	text-align: left;
