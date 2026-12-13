@@ -588,9 +588,13 @@ video {
   .main-content#blog,
   .main-content#faq, 
   .main-content#goodies,
-  .main-content#events,
   #index {
 	margin: 0 10px !important;
+	margin-bottom: 100px;
+  }
+  
+  .main-content#events {
+	margin: 0 25px !important;
 	margin-bottom: 100px;
   }
 
